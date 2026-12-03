@@ -21,9 +21,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect JOB-ALIO
+      - name: Collect JOB-ALIO and Cleaneye
         env:
           ALIO_API_KEY: ${{ secrets.ALIO_API_KEY }}
+          CLEANEYE_API_KEY: ${{ secrets.CLEANEYE_API_KEY }}
+          CLEANEYE_SIDO_CODES: ${{ vars.CLEANEYE_SIDO_CODES }}
         run: python collect.py
       - name: Save updated data
         run: |
