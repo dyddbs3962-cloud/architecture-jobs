@@ -67,6 +67,10 @@ def clean_text(value):
     return '' if v.lower() in ('null','none','-') else v
 
 
+class CleaneyeNoData(RuntimeError):
+    pass
+
+
 def cleaneye_rows(key, code):
     url=CLEANEYE_ENDPOINT+'?'+urlencode({'serviceKey':key,'sidoCd':code,'type':'xml'})
     for attempt in range(3):
@@ -81,6 +85,8 @@ def cleaneye_rows(key, code):
     for node in root.iter():
         node.tag=node.tag.split('}')[-1]
     result=clean_text(root.findtext('.//resultCode'))
+    if result in ('3','03','003','0003'):
+        raise CleaneyeNoData(f'클린아이 {code}: 코드 3 (조회 데이터 없음 또는 지역코드 확인 필요)')
     if result not in ('0','00','000','0000'):
         safe=result if result.isdigit() and len(result)<8 else 'unknown'
         raise RuntimeError(f'클린아이 {code}: 응답 오류 코드 {safe}. 승인/키/지역코드 확인')
@@ -126,21 +132,41 @@ def normalize_cleaneye(r,today):
     return {'id':'cleaneye-'+sn,'company':company,'title':title,'type':kind,'region':region,'url':url,'sector':'공기업·공공기관','role':matches[0][0],'deadline':deadline,'start':day(r.get('PUB_DATE')),'keywords':[k for k in keywords if k],'source':'클린아이','qualification':qualification,'totalHeadcount':clean_text(r.get('EMPLOY_NUM')),'architectureConfirmed':False}
 
 
-def collect_cleaneye(today):
+def collect_cleaneye(today, old):
     key=unquote(os.environ.get('CLEANEYE_API_KEY','').strip())
     if not key: raise RuntimeError('CLEANEYE_API_KEY Secret을 등록하세요.')
-    # Consecutive code candidates; override if provider code table differs.
+    # Candidate codes, not a verified official code list.
     codes=os.environ.get('CLEANEYE_SIDO_CODES','').split(',') if os.environ.get('CLEANEYE_SIDO_CODES') else [f'007{i:03d}' for i in range(1,18)]
-    found={}; raw=0
+    found={}; raw=0; successful=set(); unavailable={}
     for code in dict.fromkeys(c.strip() for c in codes if c.strip()):
         if not re.fullmatch(r'\d{6}',code): raise RuntimeError('클린아이 지역코드 형식 오류')
-        rows=cleaneye_rows(key,code); raw+=len(rows); count=0
+        try:
+            rows=cleaneye_rows(key,code)
+        except (CleaneyeNoData, RuntimeError) as e:
+            unavailable[code]=str(e)
+            print(f'::warning::{e} — 다음 지역 계속 조회', flush=True)
+            continue
+        raw+=len(rows); count=0
         for r in rows:
             j=normalize_cleaneye(r,today)
-            if j: found[j['id']]=j; count+=1
-        print(f'클린아이 {code}: 조회 {len(rows)}건 / 후보 {count}건')
+            if j:
+                j['cleaneyeRegionCode']=code
+                found[j['id']]=j; count+=1
+        successful.add(code)
+        print(f'클린아이 {code}: 조회 {len(rows)}건 / 후보 {count}건',flush=True)
         time.sleep(.25)
-    print(f'클린아이 합계: 조회 {raw}건 / 고유 후보 {len(found)}건')
+    if not successful:
+        raise RuntimeError('클린아이 정상 응답 지역 0개: 기존 데이터 보존. 지역코드/키/서비스 상태 확인')
+    fresh=len(found); preserved=0
+    if unavailable:
+        for j in old:
+            if not str(j.get('id','')).startswith('cleaneye-') or j['id'] in found: continue
+            if not j.get('deadline') or j['deadline']<today: continue
+            if j.get('cleaneyeRegionCode') in successful: continue
+            j=dict(j); j['stale']=True
+            found[j['id']]=j; preserved+=1
+    print(f'클린아이 합계: 조회 {raw}건 / 신규 조회 후보 {fresh}건 / 기존 보존 {preserved}건')
+    print(f'클린아이 지역 상태: 정상 {len(successful)}개 / 미확인 {len(unavailable)}개 ({", ".join(unavailable) or "없음"})')
     return found
 
 
@@ -166,10 +192,10 @@ def collect():
         time.sleep(.25)
     else: raise RuntimeError('페이지 상한 초과: 기존 데이터 보존')
     print(f'JOB-ALIO: 조회 {seen}건 / 후보 {len(found)}건')
-    local=collect_cleaneye(today)
+    old=json.loads((ROOT/'jobs.json').read_text(encoding='utf-8'))
+    local=collect_cleaneye(today, old)
     found.update(local)
     watch=json.loads((ROOT/'watchlist.json').read_text(encoding='utf-8'))
-    old=json.loads((ROOT/'jobs.json').read_text(encoding='utf-8'))
     new=set(found)-{j['id'] for j in old}
     ordered=sorted(found.values(),key=lambda j:(j['deadline'] or '9999',j['id']))
     output=ROOT/'jobs.json'; temp=output.with_suffix('.tmp')
