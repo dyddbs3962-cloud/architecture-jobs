@@ -1,0 +1,192 @@
+[
+  {
+    "id": "demo-lh",
+    "company": "한국토지주택공사 (LH)",
+    "title": "채용 확인 대상 · 건축 기술",
+    "type": "기타",
+    "region": "전국",
+    "url": "https://www.lh.or.kr/",
+    "demo": true,
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "watch": true
+  },
+  {
+    "id": "demo-water",
+    "company": "한국수자원공사",
+    "title": "채용 확인 대상 · 건축 기술",
+    "type": "기타",
+    "region": "전국",
+    "url": "https://www.kwater.or.kr/",
+    "demo": true,
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "watch": true
+  },
+  {
+    "id": "demo-sh",
+    "company": "서울주택도시개발공사",
+    "title": "채용 확인 대상 · 건축 기술",
+    "type": "기타",
+    "region": "서울",
+    "url": "https://www.i-sh.co.kr/",
+    "demo": true,
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "watch": true
+  },
+  {
+    "id": "demo-kalis",
+    "company": "국토안전관리원",
+    "title": "채용 확인 대상 · 시설·안전",
+    "type": "기타",
+    "region": "전국",
+    "url": "https://www.kalis.or.kr/",
+    "demo": true,
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "watch": true
+  },
+  {
+    "id": "watch-hdec",
+    "company": "현대건설",
+    "title": "채용 확인 대상 · 건축시공",
+    "sector": "건설사",
+    "role": "건축시공",
+    "keywords": [
+      "건축주택",
+      "공사관리",
+      "공무",
+      "품질"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://recruit.hdec.co.kr/",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-samsung",
+    "company": "삼성물산 건설부문",
+    "title": "채용 확인 대상 · 건축시공",
+    "sector": "건설사",
+    "role": "건축시공",
+    "keywords": [
+      "건축",
+      "현장관리",
+      "EPC"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://www.samsungcareers.com/subsid/detail/B12",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-daewoo",
+    "company": "대우건설",
+    "title": "채용 확인 대상 · 건축시공",
+    "sector": "건설사",
+    "role": "건축시공",
+    "keywords": [
+      "건축시공",
+      "공무",
+      "품질"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://recruit.daewooenc.com/",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-dl",
+    "company": "DL이앤씨",
+    "title": "채용 확인 대상 · 건축시공",
+    "sector": "건설사",
+    "role": "건축시공",
+    "keywords": [
+      "건축",
+      "주택사업",
+      "설계",
+      "공무"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://www.dlenc.co.kr/careers/job/FieldEmpListPJ.do",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-gs",
+    "company": "GS건설",
+    "title": "채용 확인 대상 · 건축시공",
+    "sector": "건설사",
+    "role": "건축시공",
+    "keywords": [
+      "건축",
+      "주택",
+      "설계",
+      "공무"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://www.gsenc.com/",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-shinyoung",
+    "company": "신영그룹",
+    "title": "채용 확인 대상 · 부동산 개발·시행",
+    "sector": "부동산 개발",
+    "role": "부동산 개발·시행",
+    "keywords": [
+      "시행",
+      "사업성 검토",
+      "사업기획",
+      "부동산 컨설팅"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://www.shinyounggroup.com/cr/recruitment.aspx",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-hdc",
+    "company": "IPARK현대산업개발",
+    "title": "채용 확인 대상 · 개발 PM·인허가",
+    "sector": "부동산 개발",
+    "role": "개발 PM·인허가",
+    "keywords": [
+      "복합개발",
+      "도시정비",
+      "사업관리",
+      "상품전략"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://recruit.incruit.com/hdc-dvp/",
+    "watch": true,
+    "demo": true
+  },
+  {
+    "id": "watch-skdnd",
+    "company": "SK디앤디",
+    "title": "채용 확인 대상 · 부동산 개발·시행",
+    "sector": "부동산 개발",
+    "role": "부동산 개발·시행",
+    "keywords": [
+      "주거 개발",
+      "오피스",
+      "사업기획",
+      "투자 운영"
+    ],
+    "type": "기타",
+    "region": "지역 미확인",
+    "url": "https://www.wanted.co.kr/wd/310698",
+    "watch": true,
+    "demo": true
+  }
+]
