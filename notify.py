@@ -1,4 +1,4 @@
-"""Send notifications to the owner's explicitly configured subscription only."""
+"""Send notifications to all opted-in push subscribers of this app."""
 import json, os, sys, uuid
 from datetime import datetime, timezone, timedelta, date
 from pathlib import Path
@@ -33,10 +33,10 @@ def active_jobs(rows, today):
     return out
 
 
-def send(key, subscription, title, body, event):
-    payload = {'app_id': APP_ID, 'include_subscription_ids': [subscription],
-               'target_channel': 'push', 'headings': {'en': title}, 'contents': {'en': body},
-               'url': SITE, 'idempotency_key': str(uuid.uuid5(uuid.NAMESPACE_URL, APP_ID+'|'+subscription+'|'+event)), 'ttl': 86400}
+def send(key, title, body, event):
+    payload = {'app_id': APP_ID, 'included_segments': ['Subscribed Users'],
+               'target_channel': 'push', 'isAnyWeb': True, 'isIos': False, 'isAndroid': False,  'headings': {'en': title}, 'contents': {'en': body},
+               'url': SITE, 'idempotency_key': str(uuid.uuid5(uuid.NAMESPACE_URL, APP_ID+'|all-web-subscribers|'+event)), 'ttl': 86400}
     req = Request('https://api.onesignal.com/notifications?c=push', data=json.dumps(payload).encode(),
                   headers={'Authorization': 'Key '+key, 'Content-Type': 'application/json'}, method='POST')
     try:
@@ -44,7 +44,7 @@ def send(key, subscription, title, body, event):
     except HTTPError as e: raise RuntimeError(f'OneSignal HTTP {e.code}: 키·앱·구독 상태 확인') from None
     except Exception: raise RuntimeError('OneSignal 연결 또는 응답 오류') from None
     if not response.get('id') or response.get('errors') or response.get('recipients') == 0:
-        raise RuntimeError('OneSignal 발송 대상 없음 또는 요청 오류: 수신 ID와 구독 상태 확인')
+        raise RuntimeError('OneSignal 발송 대상 없음 또는 요청 오류: Subscribed Users 세그먼트와 웹 푸시 구독 상태 확인')
     print('OneSignal 발송 요청 접수:', title)
 
 
@@ -58,13 +58,10 @@ def summary(items):
 
 def main():
     key=os.environ.get('ONESIGNAL_API_KEY','').strip()
-    sub=os.environ.get('ONESIGNAL_SUBSCRIPTION_ID','').strip()
     test=os.environ.get('PUSH_TEST','').lower()=='true'
-    if not key or not sub:
-        if test: raise RuntimeError('ONESIGNAL_API_KEY와 ONESIGNAL_SUBSCRIPTION_ID를 등록하세요.')
-        print('푸시 미설정: 수신 ID 및 API Key 등록 전까지 발송 생략');return
-    try: uuid.UUID(sub)
-    except ValueError: raise RuntimeError('수신 ID 형식 오류') from None
+    if not key:
+        if test: raise RuntimeError('ONESIGNAL_API_KEY를 등록하세요.')
+        print('푸시 미설정: API Key 등록 전까지 발송 생략');return
     today=datetime.now(KST).date()
     jobs=active_jobs(json.loads((ROOT/'jobs.json').read_text(encoding='utf-8')),today)
     # First run is a baseline, so existing postings do not flood the phone.
@@ -73,12 +70,12 @@ def main():
         state={'seen':sorted(jobs),'reminders':[]};save(state)
         print('최초 기준 공고 저장:', len(jobs))
     if test:
-        send(key,sub,'건축 취뽀 · 테스트 알림','연결 성공! 이 알림이 보이면 아이폰 수신이 정상입니다.', 'test:'+os.environ.get('GITHUB_RUN_ID',str(uuid.uuid4())))
+        send(key,'건축 취뽀 · 테스트 알림','전체 구독자 연결 테스트입니다. 이 알림이 보이면 수신이 정상입니다.', 'test:'+os.environ.get('GITHUB_RUN_ID',str(uuid.uuid4())))
         return
     seen=set(state['seen']); reminders=set(state['reminders'])
     new=sorted(set(jobs)-seen)
     if new:
-        send(key,sub,f'건축 관련 신규 후보 {len(new)}건',summary([jobs[i][0] for i in new]),'new:'+','.join(new))
+        send(key,f'건축 관련 신규 후보 {len(new)}건',summary([jobs[i][0] for i in new]),'new:'+','.join(new))
         seen.update(new);state['seen']=sorted(seen);save(state)
     # Each milestone is sent once per posting and deadline, at the first successful hourly run on that KST date.
     for d in (7,3,1):
@@ -89,7 +86,7 @@ def main():
                 if mark not in reminders: due.append((mark,j))
         if due:
             due.sort(key=lambda x:x[0]); marks=[m for m,_ in due]
-            send(key,sub,f'채용 마감 D-{d} · {len(due)}건',summary([j for _,j in due]),'deadline:'+','.join(marks))
+            send(key,f'채용 마감 D-{d} · {len(due)}건',summary([j for _,j in due]),'deadline:'+','.join(marks))
             reminders.update(marks);state['reminders']=sorted(reminders);save(state)
     print('푸시 확인 완료: 새 공고',len(new),'건')
 
