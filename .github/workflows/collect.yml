@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       test_push:
-        description: "아이폰 테스트 알림 보내기"
+        description: "전체 구독자에게 테스트 알림 보내기"
         type: boolean
         default: false
   schedule:
@@ -58,7 +58,6 @@ jobs:
         continue-on-error: true
         env:
           ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
-          ONESIGNAL_SUBSCRIPTION_ID: ${{ secrets.ONESIGNAL_SUBSCRIPTION_ID }}
           PUSH_TEST: ${{ inputs.test_push }}
         run: python notify.py
       - name: Save notification state
