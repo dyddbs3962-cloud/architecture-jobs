@@ -2216,6 +2216,52 @@
     "cleaneyeRegionCode": "007013"
   },
   {
+    "id": "cleaneye-82154",
+    "company": "금천구시설관리공단",
+    "title": "[2026년 제9회] 금천구시설관리공단 기간제근로자(안내데스크) 채용 공고",
+    "type": "신입",
+    "region": "서울특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82154",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-14",
+    "start": "2026-12-04",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "없음 / 온라인지원(https://recruit.incruit.com/gfmc/job/) 또는 우편등기 및 방문접수 / 서류전형, 면접전형",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007001"
+  },
+  {
+    "id": "cleaneye-82155",
+    "company": "금천구시설관리공단",
+    "title": "[2026년 제10회] 금천구시설관리공단 기간제근로자(수영지도) 채용 공고",
+    "type": "신입",
+    "region": "서울특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82155",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-14",
+    "start": "2026-12-04",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "수영지도 / 인명구조자격증(필수) / 없음 / 온라인지원 및 방문제출 / 서류전형, 면접전형",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007001"
+  },
+  {
     "id": "alio-307595",
     "company": "한국상하수도협회",
     "title": "2026년 한국상하수도협회 제3차 신규직원(정규직) 채용공고",
