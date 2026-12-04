@@ -34,8 +34,8 @@ def active_jobs(rows, today):
 
 
 def send(key, title, body, event):
-    payload = {'app_id': APP_ID, 'included_segments': ['Subscribed Users'],
-               'target_channel': 'push', 'isAnyWeb': True, 'isIos': False, 'isAndroid': False,  'headings': {'en': title}, 'contents': {'en': body},
+    payload = {'app_id': APP_ID, 'included_segments': ['Total Subscriptions'],
+               'target_channel': 'push', 'headings': {'en': title}, 'contents': {'en': body},
                'url': SITE, 'idempotency_key': str(uuid.uuid5(uuid.NAMESPACE_URL, APP_ID+'|all-web-subscribers|'+event)), 'ttl': 86400}
     req = Request('https://api.onesignal.com/notifications?c=push', data=json.dumps(payload).encode(),
                   headers={'Authorization': 'Key '+key, 'Content-Type': 'application/json'}, method='POST')
@@ -43,8 +43,19 @@ def send(key, title, body, event):
         with urlopen(req, timeout=30) as r: response = json.load(r)
     except HTTPError as e: raise RuntimeError(f'OneSignal HTTP {e.code}: 키·앱·구독 상태 확인') from None
     except Exception: raise RuntimeError('OneSignal 연결 또는 응답 오류') from None
-    if not response.get('id') or response.get('errors') or response.get('recipients') == 0:
-        raise RuntimeError('OneSignal 발송 대상 없음 또는 요청 오류: Subscribed Users 세그먼트와 웹 푸시 구독 상태 확인')
+    errors = response.get('errors')
+    if not response.get('id'):
+        # Print only recognized diagnostic categories, never raw responses or subscriber identifiers.
+        message = str(errors).lower()
+        if 'segment' in message:
+            reason = '세그먼트 이름 또는 설정 오류: Total Subscriptions 확인'
+        elif 'not subscribed' in message or 'no subscribers' in message or 'no recipients' in message:
+            reason = '수신 가능한 구독자 없음: Users & subscriptions의 구독 상태 확인'
+        else:
+            reason = '알림 생성 실패: OneSignal 발송 대상 또는 설정 확인'
+        raise RuntimeError(reason)
+    if errors:
+        print('경고: OneSignal 알림 생성 완료, 일부 대상 제외 가능. 관리자 페이지에서 결과 확인')
     print('OneSignal 발송 요청 접수:', title)
 
 
