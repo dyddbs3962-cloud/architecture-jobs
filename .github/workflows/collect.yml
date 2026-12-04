@@ -1,6 +1,11 @@
 name: 건축 채용공고 수집 및 배포
 on:
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: "아이폰 테스트 알림 보내기"
+        type: boolean
+        default: false
   schedule:
     - cron: '17 * * * *'
 permissions:
@@ -41,8 +46,33 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html jobs.json sw.js manifest.webmanifest icon.png icon-192.png _site/
+          mkdir -p _site/push
+          cp OneSignalSDKWorker.js _site/push/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - uses: actions/deploy-pages@v4
         id: deploy
+      - name: Send push notifications
+        id: notify
+        continue-on-error: true
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ONESIGNAL_SUBSCRIPTION_ID: ${{ secrets.ONESIGNAL_SUBSCRIPTION_ID }}
+          PUSH_TEST: ${{ inputs.test_push }}
+        run: python notify.py
+      - name: Save notification state
+        if: ${{ steps.notify.outcome == 'success' || steps.notify.outcome == 'failure' }}
+        run: |
+          if [ -f push-state.json ]; then
+            git add push-state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update notification history'
+              git push
+            fi
+          fi
+      - name: Check notification result
+        if: ${{ steps.notify.outcome == 'failure' }}
+        run: |
+          echo '::error::Push failed; site deployment already completed. Check Send push notifications log.'
+          exit 1
