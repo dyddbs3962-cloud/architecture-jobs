@@ -2221,6 +2221,29 @@
     "cleaneyeRegionCode": "007001"
   },
   {
+    "id": "cleaneye-82188",
+    "company": "창녕군시설관리공단",
+    "title": "창녕군시설관리공단 환경시설1팀 기간제근로자 공개채용 공고",
+    "type": "신입",
+    "region": "경상남도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82188",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-17",
+    "start": "2026-12-07",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "창녕하수처리장 유지보수 보조 / 없음 / 방문접수(본인 또는 대리인) / 1차 서류전형, 2차 면접시험(1차 서류전형 합격자에 한함)",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007015"
+  },
+  {
     "id": "alio-307645",
     "company": "한전KDN",
     "title": "한전KDN(주) 광주전남본부 직할 AMI분야 비정규직(장애인) 모집공고(2차)",
@@ -2446,6 +2469,29 @@
     "cleaneyeRegionCode": "007012"
   },
   {
+    "id": "cleaneye-82191",
+    "company": "가평군시설관리공단",
+    "title": "2027년도 가평군시설관리공단 생활체육팀 기간제·단시간근로자 채용 공고",
+    "type": "경력무관",
+    "region": "경기도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82191",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-18",
+    "start": "2026-12-14",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "",
+    "totalHeadcount": "",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007008"
+  },
+  {
     "id": "alio-307820",
     "company": "한전KDN",
     "title": "한전KDN(주) 강원사업처  전력통신 업무보조원 모집공고",
@@ -2465,6 +2511,28 @@
     "source": "JOB-ALIO",
     "qualification": "가. 공통\r\n- 일반 : 학력, 연령, 외국어 제한 없음\r\n- 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n- 자격 : 건설업 기초 안전보건교육 이수자 또는 이수 가능자(계약시 증빙)\r\n- 기타 : 당사 인사규정 2.1.4(채용결격사유)에 해당하지 않는자(붙임1 참조)\r\n\r\n나. 현장보조원\r\n- PC,노트북,프린터 유지보수 업무, ICT설비 점검 보조업무 수행이 가능한 자\r\n- EXCEL, HWP 등 문서 작성 및 정리, 컴퓨터 활용 능력이 가능한 자",
     "totalHeadcount": 1,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "alio-307882",
+    "company": "국립공원공단",
+    "title": "[중부지역본부] 국립공원공단 중부권역 내 공무직 직원 채용 공고",
+    "type": "신입",
+    "region": "충북,충남",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307882",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-21",
+    "start": "2026-12-07",
+    "keywords": [
+      "건설",
+      "무기계약직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "ㆍ공단「인사규정」제18조(결격사유)에 해당되지 않은 자\r\nㆍ공고일 기준 공단「공무직 직원 등 관리규칙」제15조(정년)에 도달 하지 않은 자(공통: 만 60세 / 별도: 환경관리_청사미화 직원 만 65세)\r\nㆍ근무시작(예정)일부터 근무 가능한 자\r\nㆍ그 외 전공, 학력 등 제한 없음\r\n※ [환경관리_청사미화] 보건증 소지자(점검내역 모두‘정상’판정을 받은 자)",
+    "totalHeadcount": 2,
     "architectureConfirmed": false
   },
   {
