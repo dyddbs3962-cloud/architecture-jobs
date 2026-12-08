@@ -1467,6 +1467,28 @@
     "architectureConfirmed": false
   },
   {
+    "id": "alio-307906",
+    "company": "주택관리공단(주)",
+    "title": "계약직 채용공고(주택관리공단 광주전남지사)",
+    "type": "신입",
+    "region": "전남광주",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307906",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-15",
+    "start": "2026-12-08",
+    "keywords": [
+      "건설",
+      "비정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "○ 응시자격\r\n· 학력, 어학, 성별, 연령 : 제한없음\r\n· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능\r\n· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
+    "totalHeadcount": 1,
+    "architectureConfirmed": false
+  },
+  {
     "id": "cleaneye-81894",
     "company": "가평군시설관리공단",
     "title": "2027년도 가평군시설관리공단 체육센터(한석봉·청평·조종) 기간제근로자 채용 공고",
@@ -2283,6 +2305,29 @@
     "totalHeadcount": "",
     "architectureConfirmed": false,
     "cleaneyeRegionCode": "007008"
+  },
+  {
+    "id": "cleaneye-82228",
+    "company": "노원구시설관리공단",
+    "title": "[노원구시설관리공단]기간제근로자 공개경쟁 채용 공고",
+    "type": "신입",
+    "region": "서울특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82228",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-18",
+    "start": "2026-12-08",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "없음 / 채용사이트 접수(공고문 참조) / 공고문 참조",
+    "totalHeadcount": "4",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007001"
   },
   {
     "id": "alio-307820",
