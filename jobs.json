@@ -426,6 +426,29 @@
     "architectureConfirmed": false
   },
   {
+    "id": "alio-307972",
+    "company": "한전KPS(주)",
+    "title": "한전KPS(주)한빛2사업소 단기노무원 모집 공고(3-21차 계획예방정비공사 1차)",
+    "type": "신입",
+    "region": "전남광주",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307972",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-11",
+    "start": "2026-12-09",
+    "keywords": [
+      "건설안전",
+      "건설",
+      "비정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "채용예정일 즉시 근무가능한 자(근무기간 참조)\r\n안전감시단 : 산업안전산업기사 또는 건설안전산업기사 이상\r\n간호사 : 간호사면허증\r\n안전보조(장애인) : 장애인고용촉진 및 직업재활법 제2조 제1호의 규정에 의한 장애인",
+    "totalHeadcount": 23,
+    "architectureConfirmed": false
+  },
+  {
     "id": "cleaneye-81665",
     "company": "재단법인 사천시 복지 청소년재단",
     "title": "2026년 사천시 복지청소년재단 직원 채용(누리원 시설관리)",
@@ -1334,6 +1357,28 @@
     ],
     "source": "JOB-ALIO",
     "qualification": "○ 응시자격\r\n· 학력, 어학, 성별, 연령 : 제한없음\r\n· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능\r\n· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
+    "totalHeadcount": 1,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "alio-307971",
+    "company": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 본부 고용환경부 BF인증팀] 2026년 기간제 근로자(체험형 청년인턴) 채용공고",
+    "type": "체험형",
+    "region": "경기",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307971",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-16",
+    "start": "2026-12-09",
+    "keywords": [
+      "건축",
+      "청년인턴(체험형)",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "○ 공통사항\r\n-「국가공무원법」제33조에 저촉되지 않는 자로서 임용시 즉시 근무가능한 자(근무 불가능시 합격 취소)\r\n- 한국장애인고용공단 「인사규정」제12조(결격사유)에 해당되지 않는 자\r\n- 접수마감일 기준 만 15세이상 만 34세 이하인 자\r\n\r\n○ 편의시설 컨설팅 및 BF인증 지원업무(사무행정 업무) 수행이 가능한 자(건축관련분야 우대)",
     "totalHeadcount": 1,
     "architectureConfirmed": false
   },
@@ -2493,6 +2538,28 @@
     "totalHeadcount": "4",
     "architectureConfirmed": false,
     "cleaneyeRegionCode": "007009"
+  },
+  {
+    "id": "alio-307974",
+    "company": "항공안전기술원",
+    "title": "항공안전기술원 2026년 4차 직원(정규·무기직) 채용 공고",
+    "type": "신입",
+    "region": "서울,인천,세종",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307974",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-24",
+    "start": "2026-12-09",
+    "keywords": [
+      "건축",
+      "정규직,무기계약직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "ㅇ 채용공고문에서 제시한 지원자격을 충족하는 자\r\nㅇ 채용분야별로 지원자격이 상이하니, 자세한 사항은 첨부파일의 채용공고문을 참조해주시기 바랍니다.",
+    "totalHeadcount": 5,
+    "architectureConfirmed": false
   },
   {
     "id": "cleaneye-82231",
