@@ -181,6 +181,75 @@
     "cleaneyeRegionCode": "007001"
   },
   {
+    "id": "cleaneye-82307",
+    "company": "구리도시공사",
+    "title": "갈매멀티스포츠센터 일용계약직(여자탈의실 등)모집 공고",
+    "type": "경력무관",
+    "region": "경기도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82307",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-09",
+    "start": "2026-04-13",
+    "keywords": [
+      "건설",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "기계 관련 기능사 / 건설기계(농기계) 조종사 면허 / 기타 기계, 전기,. 건축 관련 자격증",
+    "totalHeadcount": "",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007008"
+  },
+  {
+    "id": "cleaneye-82309",
+    "company": "구리도시공사",
+    "title": "갈매멀티스포츠센터 시간제근무자(탁구장 시설관리) 모집 공고",
+    "type": "경력무관",
+    "region": "경기도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82309",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-09",
+    "start": "2026-04-21",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "경력자",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007008"
+  },
+  {
+    "id": "cleaneye-82310",
+    "company": "구리도시공사",
+    "title": "갈매멀티스포츠센터 일용계약직(여자탈의실,볼링장 기계실) 모집 공고",
+    "type": "경력무관",
+    "region": "경기도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82310",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-09",
+    "start": "2026-04-21",
+    "keywords": [
+      "건설",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "기계 관련 기능사 / 건설기계(농기계) 조종사 면허 / 기타 기계, 전기,. 건축 관련 자격증",
+    "totalHeadcount": "2",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007008"
+  },
+  {
     "id": "alio-307308",
     "company": "재단법인 건설기술교육원",
     "title": "2027년 건설기술교육원 신입사원 신규채용 공고",
