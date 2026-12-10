@@ -1317,6 +1317,29 @@
     "cleaneyeRegionCode": "007004"
   },
   {
+    "id": "cleaneye-82387",
+    "company": "중랑구시설관리공단",
+    "title": "중랑구시설관리공단(중랑문화체육팀) 12월 시간강사 채용 공고",
+    "type": "경력무관",
+    "region": "서울특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82387",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-16",
+    "start": "2026-12-10",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "",
+    "totalHeadcount": "2",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007001"
+  },
+  {
     "id": "alio-307695",
     "company": "한국과학기술기획평가원",
     "title": "제2027-1회 한국과학기술기획평가원 정규직 공개채용",
@@ -2447,6 +2470,29 @@
     "qualification": "ㅇ 채용공고문에서 제시한 지원자격을 충족하는 자\r\nㅇ 채용분야별로 지원자격이 상이하니, 자세한 사항은 첨부파일의 채용공고문을 참조해주시기 바랍니다.",
     "totalHeadcount": 5,
     "architectureConfirmed": false
+  },
+  {
+    "id": "cleaneye-82394",
+    "company": "성동문화재단",
+    "title": "성동12호점 우리동네키움센터 서울숲아이꿈누리터 직원(전일제 돌봄교사) 채용 공고",
+    "type": "경력무관",
+    "region": "서울특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82394",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-25",
+    "start": "2026-12-10",
+    "keywords": [
+      "시설관리",
+      "일반정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "돌봄 프로그램 계획 및 운영, 시설관리 및 아동 돌봄에 관련된 업무 등 / 사회복지사 2급 이상 / 보육교사 2급 이상 / 유치원, 초중등교사 자격증 / 청소년지도사 2급 이상 / 이메일 접수 / 1단계 서류심사 - 2단계  면접심사",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007001"
   },
   {
     "id": "alio-307992",
