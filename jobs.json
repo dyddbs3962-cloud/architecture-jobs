@@ -1,209 +1,5 @@
 [
   {
-    "id": "alio-307931",
-    "company": "한국수자원공사",
-    "title": "[한국수자원공사] 충남중부권지사 단기계약근로자(기술관리_설비운영(배출수 처리시설)) 채용 공고",
-    "type": "신입",
-    "region": "충남",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=307931",
-    "sector": "공기업·공공기관",
-    "role": "건축 기술",
-    "deadline": "2026-12-16",
-    "start": "2026-12-09",
-    "keywords": [
-      "건설",
-      "비정규직",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "JOB-ALIO",
-    "qualification": "□ 연령, 성별, 학력 제한 없음\r\n□ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외)\r\n□ 우리 공사 인사규정에 의한 결격사유가 없는 자\r\n□ 채용예정일부터 현업 근무가 가능한 자",
-    "totalHeadcount": 1,
-    "architectureConfirmed": false
-  },
-  {
-    "id": "alio-307964",
-    "company": "주택관리공단(주)",
-    "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
-    "type": "채용형",
-    "region": "충북",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=307964",
-    "sector": "공기업·공공기관",
-    "role": "건축 기술",
-    "deadline": "2026-12-16",
-    "start": "2026-12-09",
-    "keywords": [
-      "건설",
-      "청년인턴(채용형)",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "JOB-ALIO",
-    "qualification": "○ 응시자격\r\n· 학력, 어학, 성별, 연령 : 제한없음\r\n· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능\r\n· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
-    "totalHeadcount": 1,
-    "architectureConfirmed": false
-  },
-  {
-    "id": "alio-307971",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 본부 고용환경부 BF인증팀] 2026년 기간제 근로자(체험형 청년인턴) 채용공고",
-    "type": "체험형",
-    "region": "경기",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=307971",
-    "sector": "공기업·공공기관",
-    "role": "건축 기술",
-    "deadline": "2026-12-16",
-    "start": "2026-12-09",
-    "keywords": [
-      "건축",
-      "청년인턴(체험형)",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "JOB-ALIO",
-    "qualification": "○ 공통사항\r\n-「국가공무원법」제33조에 저촉되지 않는 자로서 임용시 즉시 근무가능한 자(근무 불가능시 합격 취소)\r\n- 한국장애인고용공단 「인사규정」제12조(결격사유)에 해당되지 않는 자\r\n- 접수마감일 기준 만 15세이상 만 34세 이하인 자\r\n\r\n○ 편의시설 컨설팅 및 BF인증 지원업무(사무행정 업무) 수행이 가능한 자(건축관련분야 우대)",
-    "totalHeadcount": 1,
-    "architectureConfirmed": false
-  },
-  {
-    "id": "cleaneye-81676",
-    "company": "창녕군시설관리공단",
-    "title": "2027년 창녕군시설관리공단(복지사업팀) 기간제근로자 공개채용 공고",
-    "type": "신입",
-    "region": "경상남도",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81676",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-11-26",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "각 사업장별 상이 / 없음 / 방문접수(본인 또는 대리인) / 1차 서류전형, 2차 면접시험(1차 서류전형 합격자에 한함)",
-    "totalHeadcount": "17",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007015"
-  },
-  {
-    "id": "cleaneye-81899",
-    "company": "인천광역시서해구시설공단",
-    "title": "2026년 서해구시설관리공단 가좌노인복지관 기간제(노인맞춤돌봄 생활지원사) 채용 공고",
-    "type": "경력무관",
-    "region": "인천광역시",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81899",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-12-01",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "노인맞춤돌봄 생활지원사 / 없음 / 우편, 방문, 이메일 / 서류, 심사",
-    "totalHeadcount": "4",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007004"
-  },
-  {
-    "id": "cleaneye-82053",
-    "company": "가평군시설관리공단",
-    "title": "2027년 가평군시설관리공단 체육시설(스포츠사업팀·생활체육팀) 생활체육프로그램 위촉강사 모집 공고",
-    "type": "경력무관",
-    "region": "경기도",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82053",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-12-03",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "없음 / 방문 또는 e-mail",
-    "totalHeadcount": "",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007008"
-  },
-  {
-    "id": "cleaneye-82200",
-    "company": "인천광역시계양구시설관리공단",
-    "title": "인천광역시계양구시설관리공단 개방형 직위(사업본부장) 공개모집 공고",
-    "type": "경력무관",
-    "region": "인천광역시",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82200",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-12-10",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "방문, 우편 / 서류, 면접",
-    "totalHeadcount": "1",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007004"
-  },
-  {
-    "id": "cleaneye-82387",
-    "company": "중랑구시설관리공단",
-    "title": "중랑구시설관리공단(중랑문화체육팀) 12월 시간강사 채용 공고",
-    "type": "경력무관",
-    "region": "서울특별시",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82387",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-12-10",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "",
-    "totalHeadcount": "2",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007001"
-  },
-  {
-    "id": "cleaneye-82395",
-    "company": "중랑구시설관리공단",
-    "title": "중랑구시설관리공단(중랑구민체육센터팀) 시간강사 채용공고",
-    "type": "경력무관",
-    "region": "서울특별시",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82395",
-    "sector": "공기업·공공기관",
-    "role": "시설·안전",
-    "deadline": "2026-12-16",
-    "start": "2026-12-10",
-    "keywords": [
-      "시설관리",
-      "기간제",
-      "신입+경력",
-      "건축 직렬 원문 확인 필요"
-    ],
-    "source": "클린아이",
-    "qualification": "해당종목관련 지도자 자격증 / 방문접수 및 이메일접수-10508@jnfmc.or.kr / 서류전형 및 면접심사",
-    "totalHeadcount": "3",
-    "architectureConfirmed": false,
-    "cleaneyeRegionCode": "007001"
-  },
-  {
     "id": "alio-307695",
     "company": "한국과학기술기획평가원",
     "title": "제2027-1회 한국과학기술기획평가원 정규직 공개채용",
@@ -997,6 +793,29 @@
     "cleaneyeRegionCode": "007012"
   },
   {
+    "id": "cleaneye-82570",
+    "company": "경상북도문화관광공사",
+    "title": "경상북도문화관광공사 2027년 팔공산금화자연휴양림 기간제근로자 채용 면접전형 대상자 공고",
+    "type": "신입",
+    "region": "경상북도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82570",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-18",
+    "start": "2026-12-16",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "객실청소, 환경미화,  예초, 전지, 시설관리 등 / 방문",
+    "totalHeadcount": "5",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007014"
+  },
+  {
     "id": "alio-307820",
     "company": "한전KDN",
     "title": "한전KDN(주) 강원사업처  전력통신 업무보조원 모집공고",
@@ -1561,6 +1380,52 @@
     "cleaneyeRegionCode": "007008"
   },
   {
+    "id": "cleaneye-82627",
+    "company": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 정규직 시설관리사(기계설비유지관리자) 채용",
+    "type": "경력무관",
+    "region": "경상북도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82627",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-27",
+    "start": "2026-12-17",
+    "keywords": [
+      "시설관리",
+      "일반정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "기계설비유지관리자 업무 전반 / 기계설비유지관리자 중급 이상 / 국가유공자 / 온라인 접수 (https://gcmc.recruiter.co.kr/) / 서류전형→ 면접전형→ 채용신체검사 → 최종합격",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007014"
+  },
+  {
+    "id": "cleaneye-82628",
+    "company": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 정규직 시설관리사 채용",
+    "type": "경력무관",
+    "region": "경상북도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82628",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-27",
+    "start": "2026-12-17",
+    "keywords": [
+      "시설관리",
+      "일반정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "시설관리사 업무 전반 / 수질환경(산업)기사 자격증 소지자 / 국가유공자 / 온라인 접수 (https://gcmc.recruiter.co.kr/) / 서류전형→ 면접전형→ 채용신체검사 → 최종합격",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007014"
+  },
+  {
     "id": "alio-307938",
     "company": "한국환경공단",
     "title": "한국환경공단 수도권서부환경본부 자원순환관리처 기간제근로자(촉탁직) 채용 공고",
@@ -1693,6 +1558,51 @@
     "architectureConfirmed": false
   },
   {
+    "id": "alio-308126",
+    "company": "한전KPS(주)",
+    "title": "한전KPS(주)한빛2사업소 단기노무원 모집 공고(3-21차 계획예방정비공사 2차)",
+    "type": "신입",
+    "region": "전남광주",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308126",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2026-12-28",
+    "start": "2026-12-16",
+    "keywords": [
+      "건설",
+      "비정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "채용예정일 즉시 근무가능한 자(근무기간 참조)\r\n안전보조(장애인) : 장애인고용촉진 및 직업재활법 제2조 제1호의 규정에 의한 장애인",
+    "totalHeadcount": 108,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "cleaneye-82576",
+    "company": "진안군의료원",
+    "title": "직원 채용 공고(시설관리)",
+    "type": "경력무관",
+    "region": "전북특별자치도",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82576",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-28",
+    "start": "2026-12-17",
+    "keywords": [
+      "시설관리",
+      "일반정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "시설관리 업무 등 / 시설관리(채용공고 응시자격 및 조건 참조) / 방문, 등기우편, 이메일 / 1차 서류전형, 2차 면접시험",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007012"
+  },
+  {
     "id": "alio-308044",
     "company": "한전KDN",
     "title": "한전KDN(주) 경남사업처 배전자동화 성능관리분야 비정규직 모집공고",
@@ -1737,6 +1647,51 @@
     "architectureConfirmed": false
   },
   {
+    "id": "alio-308122",
+    "company": "동남권원자력의학원",
+    "title": "정규직 기술직(시설장비팀(전기)) 채용(재공고)",
+    "type": "신입",
+    "region": "부산",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308122",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-30",
+    "start": "2026-12-17",
+    "keywords": [
+      "시설 유지",
+      "정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "과학기술정보통신부 산하 정부 출연연구기관인 동남권원자력의학원에서 21세기 암치료의 새빛을 열어갈 인재를 찾습니다.\r\n\r\n우리 기관은 정부의 블라인드 채용 가이드라인에 따라 응시절차 및 방법을 준수하고 있습니다. 따라서 응시자는 모집 공고문과 블라인드 채용 유의사항을 잘 숙지하여 불이익이 발생하지 않도록 주의 바랍니다.\r\n\r\n1. 모집부문 : 정규직 기술직(시설장비팀(전기)) 채용(재공고)\r\n\r\n[담당업무]\r\n·신축 및 보수공사 전기/정보통신 설계, 시공관리(안전, 품질, 공정, 원가)\r\n·의학원 전기(수배전반,UPS, 전력, 조명설비) 및 정보통신 시설 유지관리\r\n·시설물 유지관리 인력에 관한 관리\r\n\r\n[필수사항]\r\n ㆍ전문학사 이상 학위 소지자 또는 이와 동등 이상의 자격이 있다고 인정되는 자\r\n ㆍ해당 공인영어성적 기준 점수 이상 소지자 (영어능력시험 기준 점수표 참고)\r\n ㆍ전기 공학 관련 전공자\r\n ㆍ전기산업기사 또는 전기공사산업기사 또는 이와 동등 이상 자격증 소지자\r\n ㆍ병역의 의무를 기피한 사실이 없는 자\r\n ㆍ국가공무원법 제33조의 결격사유가 없는 자\r\n ㆍ의학원 인사 및 채용 규정상 결격사유가 없는 자\r\n ㆍ공고마감일 기준 위 기준을 모두 충족하는 자\r\n\r\n[우대사항]\r\n ㆍ정보통신산업기사 또는 소방설비산업기사(전기) 자격증 소지자\r\n\r\n[근무조건]\r\n ㆍ근 무 처: 동남권원자력의학원(부산광역시 기장군 장안읍 좌동길 40)\r\n ㆍ급    여: 내규에 따라 산정\r\n\r\n[참고사항]\r\n· 의학원 사정에 의하여 타 부서로 배치 및 근무형태 전환 될 수 있음\r\n\r\n[절차]\r\n1. 서류심사 (채용예정인원의 15배수)\r\n2. 필기전형 (채용예정인원의 7배수)\r\n- 시험과목(전기기사 국가기술자격시험 수준): 전기자기학, 전력공학, 전기기기, 회로이론 및 제어공학, 전기설비기술기준\r\n3. 면접전형 (채용예정인원)\r\n4. 채용점검\r\n5. 신원조회 및 신체검사\r\n\r\n[심사기준] \r\n1. 서류심사 \r\nㆍ기관적합성 : 자기소개서 등을 바탕으로 의학원의 비전 및 핵심가치 등 \r\nㆍ업무적합성 : 경력기술서 및 경력 등을 바탕으로 직무에 대한 적합성 평가 \r\nㆍ자기소개서 및 경력(임상실습) 기술서에 편견이 개입되어 차별을 야기할 수 있는 인적사항(성명, 성별, 사진, 출신지역, 나이, 학교명, 가족사항(학력, 재산, 직업, 종교), 병역의무이행 등)과 관련된 내용이 포함되어 있는 경우 부적격 처리함 \r\nㆍ해당 응시부문의 필수응시자격(학위, 공인영어성적, 자격증) 미기재 시 부적격 처리함 \r\nㆍ응시원서 상 모집부문이 다를 경우 부적격 처리함\r\n\r\n2. 면접전형\r\nㆍ직무분야에 대한 전문성, 혁신성 및 발전가능성 등\r\nㆍ환자와 국민건강 및 직무에 대한 헌신, 상호존중, 긍정적 사고 및 적극적 행동, 책임성 등\r\nㆍ의학원에 대한 관심과 이해도, 태도 및 자세 등\r\n\r\n* 응시원서에 블라인드 채용에 위배되는 내용 기재시 불합격 처리합니다.\r\n\r\n자세한 사항은 모집공고문을 참고하시기 바랍니다.",
+    "totalHeadcount": 1,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "cleaneye-82581",
+    "company": "광주광역시 관광공사",
+    "title": "2027년 광주관광공사 육아휴직대체-시설관리(기계) 기간제근로자 채용 재공고",
+    "type": "경력무관",
+    "region": "전남광주통합특별시",
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82581",
+    "sector": "공기업·공공기관",
+    "role": "시설·안전",
+    "deadline": "2026-12-30",
+    "start": "2026-12-23",
+    "keywords": [
+      "시설관리",
+      "기간제",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "클린아이",
+    "qualification": "없음 / 이메일 접수(https://www.gjto.or.kr/board.es?mid=a10202020000&bid=0004&act=view&list_no=10273) / 서류심사, 면접심사",
+    "totalHeadcount": "1",
+    "architectureConfirmed": false,
+    "cleaneyeRegionCode": "007013"
+  },
+  {
     "id": "alio-308090",
     "company": "국립암센터",
     "title": "업무직 채용공고[261216]",
@@ -1756,6 +1711,50 @@
     "source": "JOB-ALIO",
     "qualification": "- 병역의무자로서 병역기피를 하지 않은 자\r\n- 국립암센터 인사규정에 따른 정년(만 60세)에 도달하지 않은 자\r\n * 미화 직종의 경우 만 65세\r\n- 국립암센터 인사규정에 따른 임용 결격 사유에 해당하지 않는 자\r\n- 최종합격자 발표 이후 임용예정일부터 근무 가능한 자\r\n- 암발생 및 사망률을 감소시키고 암 환자들의 삶의 질을 높이고자 하는 국립암센터 설립목적 수행에 적극 동참하고자 하는 자\r\n- 국립암센터 경내는 전 지역을 금연구역으로 설정·운영하고 있으므로 금연운동에 적극 동참하고자 하는 자\r\n\r\n<직종별 필수자격>\r\n- 시설관리(기계) : 에너지관리기능사, 에너지관리산업기사, 에너지관리기사, 에너지관리기능장 중 1개 자격증 소지자",
     "totalHeadcount": 8,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "alio-308170",
+    "company": "대한석탄공사",
+    "title": "2026년 한시적계약직 특별채용 공고(팀원급)",
+    "type": "신입",
+    "region": "강원",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
+    "sector": "공기업·공공기관",
+    "role": "건축 기술",
+    "deadline": "2027-01-03",
+    "start": "2026-12-17",
+    "keywords": [
+      "건설",
+      "비정규직",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "□ 합격 즉시 근무가능한 자\r\n□ 남성의 경우 병역 기피 사실이 없는 자\r\n□ 공사 인사규정에 의한 결격사유가 없는 자",
+    "totalHeadcount": 6,
+    "architectureConfirmed": false
+  },
+  {
+    "id": "alio-308118",
+    "company": "국가수리과학연구소",
+    "title": "2026-07 국가수리과학연구소 박사후연구원, 체험형 청년인턴 공개채용",
+    "type": "체험형",
+    "region": "대전",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308118",
+    "sector": "공기업·공공기관",
+    "role": "부동산 개발·시행",
+    "deadline": "2027-01-05",
+    "start": "2026-12-16",
+    "keywords": [
+      "개발사업",
+      "비정규직,청년인턴(체험형)",
+      "신입+경력",
+      "건축 직렬 원문 확인 필요"
+    ],
+    "source": "JOB-ALIO",
+    "qualification": "[박사후연구원]\r\n\r\nㅇ 전일제 근무 가능자\r\nㅇ (임용예정일 기준) 박사학위를 취득하고 5년이 경과하지 아니한 자 \r\n    또는 3개월 이내 박사학위 취득 예정자(학위수여예정증명서 제출이 가능한 자)\r\n  ※ 2027년 8월 졸업예정자 지원 불가\r\nㅇ 전공 : 채용 분야별 해당 전공(*공고문 및 직무설명자료 확인)\r\nㅇ (임용예정일 기준) 국가연구개발사업 참여 제한이 없는 자\r\n  ※ 자격증 및 실적 증빙자료는 서류접수 마감일 기준 인정\r\n  ※ 임용예정일 : 2027.03.01.(월)\r\n\r\n[체험형 청년인턴]\r\n\r\nㅇ 전일제 근무 가능자\r\nㅇ 대졸(4년) 또는 이와 동등 이상의 실력이 있다고 인정되는 자(학력무관)\r\nㅇ 전공 : 채용 분야별 해당 전공(*공고문 및 직무설명자료 확인)\r\n ※ 미학위자(비전공자)의 경우 동등 이상의 실력을 판단할 수 있도록 지원서 작성(경력사항, 자격증 등)\r\nㅇ (임용예정일 기준) 국가연구개발사업 참여 제한이 없는 자\r\nㅇ (임용예정일 기준) 청년고용촉진특별법 제2조제1호에 따른 만 15세 이상 34세 이하인 자\r\n ※ 국가수리과학연구소 체험형 청년인턴 근무 이력이 있는 경우 지원 불가\r\n ※ 자격증 및 실적 증빙자료는 서류접수 마감일 기준 인정\r\n ※ 임용예정일 : 수학문화연구팀(2027.02.10.(수)) / 인사총무팀(2027.02.23.(화)) / 공공기반연구부(2027.03.01.(월))",
+    "totalHeadcount": 9,
     "architectureConfirmed": false
   },
   {
